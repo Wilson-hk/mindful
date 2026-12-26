@@ -1,0 +1,32 @@
+name: Android checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Use JDK 17 and check Android SDK
+        run: |
+          echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
+          test -x "$JAVA_HOME_17_X64/bin/javac"
+          if [ ! -e "$ANDROID_HOME/build-tools/35.0.0/aapt2" ] || [ ! -e "$ANDROID_HOME/platforms/android-35/android.jar" ]; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0"
+          fi
+      - name: Test reminder logic
+        run: python3 build.py test
+      - name: Build development and unsigned packages
+        run: |
+          python3 build.py dev
+          python3 build.py unsigned
+          git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard)"
