@@ -13,6 +13,15 @@ Native Java for Android 10 and later. The app uses Chinese labels, works offline
 
 **[Download the v0.2.0 trial APK](https://github.com/Wilson-hk/mindful/releases/download/v0.2.0/Mindful-0.2.0.apk)** · [SHA-256 checksum](https://github.com/Wilson-hk/mindful/releases/download/v0.2.0/Mindful-0.2.0.apk.sha256) · [Release notes](https://github.com/Wilson-hk/mindful/releases/tag/v0.2.0)
 
+> [!IMPORTANT]
+> **Xiaomi / Redmi (HyperOS)** can freeze Mindful even while its notification says reminders are on.
+>
+> 1. Long-press the Mindful icon → App info → Battery saver → **No restrictions (无限制)**. On some phones, look under battery or background power settings. Change this for Mindful only.
+> 2. **Reopen Mindful**, grant usage access and permission to display over other apps, then tap **开启提醒**. If a notification prompt appears, respond and tap **开启提醒** again. Check that the status reads **提醒已开启**.
+> 3. Set Douyin to **mode A**, go home, then open the main Douyin app. If you already chose a purpose, returning within 30 minutes resumes the timer without asking again.
+>
+> Developer options and USB debugging are unnecessary.
+
 > This APK is signed with the `CN=Mindful local test` test certificate. Android may block an in-place update if a later release uses a different signing key. Uninstalling erases local settings and history. Keep a separate copy of anything you need before uninstalling.
 
 ![Illustration of the Chinese intent picker and follow-up reminder](docs/preview.svg)
