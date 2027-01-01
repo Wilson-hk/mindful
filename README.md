@@ -1,8 +1,23 @@
 # 想好了没
 
+[简体中文](README.md) · [English](README.en.md) · [作品介绍](https://mindful-by-hank.doublehymn15.chatgpt.site)
+
+[![Android checks](https://github.com/Wilson-hk/mindful/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/Wilson-hk/mindful/actions/workflows/check.yml)
+![Android 10+](https://img.shields.io/badge/Android-10%2B-267264)
+[![Release v0.2.0](https://img.shields.io/badge/Release-v0.2.0-b24c13)](https://github.com/Wilson-hk/mindful/releases/tag/v0.2.0)
+[![MIT License](https://img.shields.io/badge/License-MIT-555555)](LICENSE)
+
 点开小红书准备回一条消息，一不留神却刷起了推荐。**想好了没** 会问你「这次打开，想做什么？」。选「回复消息」，如果 3 分钟后还在用它，你会看到「消息回完了吗？」。你可以选择回桌面，或延长计时。
 
 Android 10 及以上 · 原生 Java · 无账号 · 不联网 · MIT
+
+**[下载 Android 试用版 v0.2.0（APK）](https://github.com/Wilson-hk/mindful/releases/download/v0.2.0/Mindful-0.2.0.apk)** · [SHA-256 校验文件](https://github.com/Wilson-hk/mindful/releases/download/v0.2.0/Mindful-0.2.0.apk.sha256) · [验证签名与源码](docs/BUILD.md)
+
+> 此包使用 `CN=Mindful local test` 测试证书签名。如果后续版本更换签名，Android 可能拒绝覆盖安装。卸载会清除本地设置和记录，请先保留需要的信息。
+
+![界面示意：选「回复消息」，3 分钟后可回桌面或再等 3 分钟](docs/preview.svg)
+
+*图为按 v0.2.0 界面绘制的示意图。实际显示随设备而异。*
 
 ## 先体验，再授权
 
@@ -45,3 +60,7 @@ python build.py dev
 开发版显示为「想好了没 · 开发版」，包名为 `local.hank.mindful.dev`。它与 `local.hank.mindful` 的安装、权限和数据相互独立。两者同时开启会分别提醒。请只开启其中一个。
 
 [构建及 0.2.0 安装包核对](docs/BUILD.md) · [真机验收与贡献](CONTRIBUTING.md) · [MIT 许可证](LICENSE)
+
+## 反馈与贡献
+
+遇到漏提醒或弹窗延迟？请在 [Issues](https://github.com/Wilson-hk/mindful/issues) 中写明机型、系统版本、提醒模式和复现步骤。请勿附账号、设备序列号、完整日志或私人消息。提交代码前请阅读[贡献指南](CONTRIBUTING.md)。

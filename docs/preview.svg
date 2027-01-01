@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 446" width="840" height="446" font-family="system-ui, sans-serif" fill="#322e29">
+<rect x="0" y="0" width="840" height="446" rx="24" fill="#eee6d8" stroke="none"/>
+<rect x="28" y="26" width="362" height="394" rx="18" fill="#fcf9f3" stroke="none"/>
+<text x="48" y="58" text-anchor="start" font-size="14" font-weight="400" fill="#aa440e">想好了没    /    预览 · 不计入统计</text>
+<text x="48" y="92" text-anchor="start" font-size="22" font-weight="700" fill="#322e29">这次打开，想做什么？</text>
+<rect x="450" y="112" width="362" height="222" rx="18" fill="#fcf9f3" stroke="none"/>
+<text x="470" y="144" text-anchor="start" font-size="14" font-weight="400" fill="#aa440e">想好了没    /    预览 · 不计入统计</text>
+<text x="470" y="178" text-anchor="start" font-size="22" font-weight="700" fill="#322e29">消息回完了吗？</text>
+<rect x="47" y="108" width="157" height="104" rx="14" fill="#fffefb" stroke="#e6dcd0"/>
+<g transform="translate(113 120)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10,3a7,7 0,1 1,0 14a7,7 0,1 1,0 -14" stroke="#403933" stroke-width="1.65" fill="none"/>
+<path d="M15,15L21,21" stroke="#D3601B" stroke-width="2.1" fill="none"/>
+</g>
+<text x="125" y="169" text-anchor="middle" font-size="16" font-weight="400" fill="#322e29">搜索信息</text>
+<text x="125" y="194" text-anchor="middle" font-size="14" font-weight="400" fill="#aa440e">5 分钟</text>
+<rect x="214" y="108" width="157" height="104" rx="14" fill="#fffefb" stroke="#e6dcd0"/>
+<g transform="translate(280 120)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12,3C6,3 2,6.5 2,11Q2,15 6,18L5,22L11,19Q22,19 22,11Q22,3 12,3Z" stroke="#403933" stroke-width="1.65" fill="none"/>
+<path d="M8,11h0.4M12,11h0.4M16,11h0.4" stroke="#D3601B" stroke-width="2.1" fill="none"/>
+</g>
+<text x="292" y="169" text-anchor="middle" font-size="16" font-weight="400" fill="#322e29">回复消息</text>
+<text x="292" y="194" text-anchor="middle" font-size="14" font-weight="400" fill="#aa440e">3 分钟</text>
+<rect x="47" y="222" width="157" height="104" rx="14" fill="#fffefb" stroke="#e6dcd0"/>
+<g transform="translate(113 234)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5,20V4Q5,2 7,2H17Q19,2 19,4V20" stroke="#403933" stroke-width="1.65" fill="none"/>
+<path d="M5,20L12,15L19,20" stroke="#D3601B" stroke-width="2.1" fill="none"/>
+</g>
+<text x="125" y="283" text-anchor="middle" font-size="16" font-weight="400" fill="#322e29">收藏与分享</text>
+<text x="125" y="308" text-anchor="middle" font-size="14" font-weight="400" fill="#aa440e">10 分钟</text>
+<rect x="214" y="222" width="157" height="104" rx="14" fill="#fffefb" stroke="#e6dcd0"/>
+<g transform="translate(280 234)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12,2a10,10 0,1 1,0 20a10,10 0,1 1,0 -20" stroke="#403933" stroke-width="1.65" fill="none"/>
+<path d="M10,8L16,12L10,16Z" stroke="#D3601B" stroke-width="2.1" fill="none"/>
+</g>
+<text x="292" y="283" text-anchor="middle" font-size="16" font-weight="400" fill="#322e29">自由娱乐</text>
+<text x="292" y="308" text-anchor="middle" font-size="14" font-weight="400" fill="#aa440e">20 分钟</text>
+<rect x="47" y="340" width="324" height="48" rx="14" fill="#fff1e2" stroke="#e5b58f"/>
+<text x="209" y="370" text-anchor="middle" font-size="16" font-weight="400" fill="#aa440e">下意识打开  ·  回桌面</text>
+<rect x="469" y="198" width="324" height="48" rx="14" fill="#fff1e2" stroke="#e5b58f"/>
+<text x="631" y="228" text-anchor="middle" font-size="16" font-weight="400" fill="#aa440e">到这里，回桌面</text>
+<rect x="469" y="258" width="324" height="48" rx="14" fill="#faf6ef" stroke="none"/>
+<text x="631" y="288" text-anchor="middle" font-size="16" font-weight="400" fill="#322e29">再过 3 分钟提醒</text>
+<text x="420" y="232" text-anchor="middle" font-size="32" font-weight="400" fill="#aa440e">→</text>
+<text x="631" y="87" text-anchor="middle" font-size="16" font-weight="400" fill="#695e55">选择「回复消息」的提醒示例</text>
+<text x="631" y="384" text-anchor="middle" font-size="14" font-weight="400" fill="#695e55">界面示意   /   v0.2.0</text>
+</svg>
