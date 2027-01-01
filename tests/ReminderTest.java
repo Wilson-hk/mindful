@@ -20,9 +20,9 @@ public final class ReminderTest {
         check(r.choose(ASK,1,90_000,3)==1);
         check(r.choose(ASK,1,90_001,3)==-1);
         check(r.current(269_999)==NONE && r.current(270_000)==1);
-        check(r.choose(1,1,270_000,3)==-1);
+        check(r.choose(1,1,270_000,3)==History.EXTEND+1);
         check(r.current(450_000)==1);
-        check(r.choose(1,4,450_001,0)==5 && !r.timed());
+        check(r.choose(1,4,450_001,0)==History.HOME+1 && !r.timed());
         r.start(1,0,20);
         check(r.defer(55));
         r.reset();
@@ -34,9 +34,10 @@ public final class ReminderTest {
         check(r.defer(100));
         r.start(2,600,1);
         check(!r.canDefer() && r.current(10_100)==NONE);
-        check(r.current(60_600)==4 && r.choose(4,5,60_600,1)==-1);
+        check(r.current(60_600)==4 && r.choose(4,5,60_600,1)==History.EXTEND+4);
         check(r.current(120_600)==4 && r.choose(4,-1,120_601,0)==-1);
-        check(r.current(240_000)==NONE && !r.timed());
+        check(r.current(240_000)==4 && !r.timed());
+        check(r.choose(4,4,240_000,0)==History.HOME+4 && r.current(240_001)==NONE);
         r.start(0,0,20);
         check(!r.canDefer() && !r.timed() && r.current(0)==NONE);
         for (int i=0; i<4; i++) {

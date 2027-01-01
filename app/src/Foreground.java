@@ -64,3 +64,4 @@ final class Foreground {
     int app() { return previous; }
     boolean paused() { return current.paused >= 0; }
 }
+

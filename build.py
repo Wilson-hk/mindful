@@ -50,7 +50,7 @@ def test(work):
     if not tests:
         sys.exit("No Java tests found.")
     run(jdk_tool("javac"), "-encoding", "UTF-8", "-d", classes,
-        APP / "src/Foreground.java", APP / "src/Reminder.java", *tests)
+        APP / "src/Foreground.java", APP / "src/History.java", APP / "src/Reminder.java", *tests)
     for case in tests:
         run(jdk_tool("java"), "-ea", "-cp", classes, PACKAGE + "." + case.stem)
 
